@@ -5,6 +5,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0004-median-of-two-sorted-arrays](https://github.com/varshini335/LeetCode/tree/master/0004-median-of-two-sorted-arrays) |
+| [0011-container-with-most-water](https://github.com/varshini335/LeetCode/tree/master/0011-container-with-most-water) |
 | [0015-3sum](https://github.com/varshini335/LeetCode/tree/master/0015-3sum) |
 | [0016-3sum-closest](https://github.com/varshini335/LeetCode/tree/master/0016-3sum-closest) |
 | [0053-maximum-subarray](https://github.com/varshini335/LeetCode/tree/master/0053-maximum-subarray) |
@@ -124,6 +125,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Two Pointers
 |  |
 | ------- |
+| [0011-container-with-most-water](https://github.com/varshini335/LeetCode/tree/master/0011-container-with-most-water) |
 | [0015-3sum](https://github.com/varshini335/LeetCode/tree/master/0015-3sum) |
 | [0016-3sum-closest](https://github.com/varshini335/LeetCode/tree/master/0016-3sum-closest) |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/varshini335/LeetCode/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
@@ -344,6 +346,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Greedy
 |  |
 | ------- |
+| [0011-container-with-most-water](https://github.com/varshini335/LeetCode/tree/master/0011-container-with-most-water) |
 | [0561-array-partition](https://github.com/varshini335/LeetCode/tree/master/0561-array-partition) |
 | [0680-valid-palindrome-ii](https://github.com/varshini335/LeetCode/tree/master/0680-valid-palindrome-ii) |
 | [0769-max-chunks-to-make-sorted](https://github.com/varshini335/LeetCode/tree/master/0769-max-chunks-to-make-sorted) |
