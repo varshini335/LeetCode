@@ -266,6 +266,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0053-maximum-subarray](https://github.com/varshini335/LeetCode/tree/master/0053-maximum-subarray) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/varshini335/LeetCode/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0152-maximum-product-subarray](https://github.com/varshini335/LeetCode/tree/master/0152-maximum-product-subarray) |
+| [0343-integer-break](https://github.com/varshini335/LeetCode/tree/master/0343-integer-break) |
 | [0392-is-subsequence](https://github.com/varshini335/LeetCode/tree/master/0392-is-subsequence) |
 | [0509-fibonacci-number](https://github.com/varshini335/LeetCode/tree/master/0509-fibonacci-number) |
 ## Math
@@ -278,6 +279,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0258-add-digits](https://github.com/varshini335/LeetCode/tree/master/0258-add-digits) |
 | [0326-power-of-three](https://github.com/varshini335/LeetCode/tree/master/0326-power-of-three) |
 | [0342-power-of-four](https://github.com/varshini335/LeetCode/tree/master/0342-power-of-four) |
+| [0343-integer-break](https://github.com/varshini335/LeetCode/tree/master/0343-integer-break) |
 | [0412-fizz-buzz](https://github.com/varshini335/LeetCode/tree/master/0412-fizz-buzz) |
 | [0507-perfect-number](https://github.com/varshini335/LeetCode/tree/master/0507-perfect-number) |
 | [0509-fibonacci-number](https://github.com/varshini335/LeetCode/tree/master/0509-fibonacci-number) |
